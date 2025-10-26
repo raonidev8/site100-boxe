@@ -1,0 +1,22 @@
+#plano_de_fundo2{
+    background-color: black;
+}
+
+#imagem_do_site_pagina_quem_somos{
+    display: block;
+    margin: 0 auto; 
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+#texto_da_pagina_quem_somos{
+    background-color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 150px;
+    width: 500px;
+    font-size: 13px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
